@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.mammujunior.twa",
+        "sha256_cert_fingerprints": ["14:12:48:AE:6B:5D:C7:51:85:2A:8B:AD:46:1D:AF:B5:C7:97:60:30:28:54:6B:64:5F:DD:63:71:00:F0:78:FF"]
+      }
+    }]
